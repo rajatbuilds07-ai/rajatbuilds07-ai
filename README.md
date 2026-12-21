@@ -31,7 +31,7 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
   <tr>
     <td width="33%" valign="top">
       <h4>⚡ Layer 1–2 · Foundations &amp; RAG</h4>
-      <sub>Tokens, Pydantic contracts, layout-aware PDF/OCR parsing, BM25 + dense RRF, HNSW tuning, multi-tenant pre-filtering &amp; semantic routing.</sub>
+      <sub>Tokens, Pydantic contracts, layout-aware PDF/OCR parsing, BM25 + dense RRF, HNSW tuning, multi-tenant pre-filtering, semantic routing &amp; incremental sync.</sub>
     </td>
     <td width="33%" valign="top">
       <h4>🧠 Layer 3–4 · Agents &amp; Evals</h4>
@@ -46,24 +46,24 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
 
 ---
 
-### Latest Episode — Day 13
+### Latest Episode — Day 14
 
 <table>
   <tr>
     <td width="210" align="center" valign="top">
-      <a href="https://rajatbuilds.pages.dev/episodes/day-13/">
-        <img src="./assets/day13_fixed.png" alt="Day 13 — Skip Vector DB" width="185" />
+      <a href="https://rajatbuilds.pages.dev/episodes/day-14/">
+        <img src="./assets/day14_fixed.png" alt="Day 14 — Stale Chunks Poison Your RAG" width="185" />
       </a>
     </td>
     <td valign="top">
-      <h4>Day 13 · Semantic Routing for RAG: When NOT to Hit the Vector DB</h4>
-      <p>Why sending <code>"Hi"</code>, pasted summaries, or live metrics straight to a Vector DB wastes <strong>+350ms</strong> and injects noise chunks—and how an <strong>8ms Semantic Router</strong> dispatches Chat, SQL, and RAG cleanly.</p>
+      <h4>Day 14 · Freshness &amp; Incremental Indexing (Doc Hashing &amp; Stale Tombstones)</h4>
+      <p>Why nightly full re-indexes burn <strong>98%+ compute</strong> while append-only inserts leave ghost pricing chunks behind—and how <strong>SHA-256 Delta Hashing + Version Tombstones</strong> keep RAG fresh at near-zero cost.</p>
       <p>
-        <a href="https://www.instagram.com/reel/DhLOJ-NSwYS/"><strong>▶ Watch Reel</strong></a>
+        <a href="https://www.instagram.com/reel/DhNuBf5Sxwl/"><strong>▶ Watch Reel</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://rajatbuilds.pages.dev/episodes/day-13/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
+        <a href="https://rajatbuilds.pages.dev/episodes/day-14/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-13-semantic-rag-routing"><strong>💻 Python Demo</strong></a>
+        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-14-incremental-rag-sync"><strong>💻 Python Demo</strong></a>
         &nbsp;·&nbsp;
         <a href="https://rajatbuilds.pages.dev/roadmap?mod=M2"><strong>🧭 100-Day Roadmap</strong></a>
         &nbsp;·&nbsp;
