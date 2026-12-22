@@ -59,6 +59,8 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
       <h4>Day 15 · Multi-Modal RAG: Charts, Slide Decks &amp; Scanned Receipts</h4>
       <p>Why text-only OCR drops <strong>40% of corporate facts</strong> locked in charts and slides—and how <strong>VLM Structured Summaries + Bound <code>image_id</code> + Cropped Page Evidence</strong> deliver 100% visual grounding.</p>
       <p>
+        <a href="https://www.instagram.com/p/DhQbtR0GaX0/"><strong>▶ Watch Reel</strong></a>
+        &nbsp;·&nbsp;
         <a href="https://rajatbuilds.pages.dev/episodes/day-15/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-15-multimodal-rag"><strong>💻 Python Demo</strong></a>
