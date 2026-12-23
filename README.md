@@ -31,7 +31,7 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
   <tr>
     <td width="33%" valign="top">
       <h4>⚡ Layer 1–2 · Foundations &amp; RAG</h4>
-      <sub>Tokens, Pydantic contracts, layout-aware PDF/OCR parsing, BM25 + dense RRF, HNSW tuning, multi-tenant pre-filtering, semantic routing &amp; multi-modal RAG.</sub>
+      <sub>Tokens, Pydantic contracts, layout-aware PDF/OCR parsing, BM25 + dense RRF, HNSW tuning, multi-tenant pre-filtering, semantic routing, multi-modal RAG &amp; GraphRAG.</sub>
     </td>
     <td width="33%" valign="top">
       <h4>🧠 Layer 3–4 · Agents &amp; Evals</h4>
@@ -46,24 +46,22 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
 
 ---
 
-### Latest Episode — Day 15
+### Latest Episode — Day 16
 
 <table>
   <tr>
     <td width="210" align="center" valign="top">
-      <a href="https://rajatbuilds.pages.dev/episodes/day-15/">
-        <img src="./assets/day15_fixed.png" alt="Day 15 — Text RAG Misses Charts and Slides" width="185" />
+      <a href="https://rajatbuilds.pages.dev/episodes/day-16/">
+        <img src="./assets/day16_fixed.png" alt="Day 16 — Why Vector RAG Fails Multi-Hop" width="185" />
       </a>
     </td>
     <td valign="top">
-      <h4>Day 15 · Multi-Modal RAG: Charts, Slide Decks &amp; Scanned Receipts</h4>
-      <p>Why text-only OCR drops <strong>40% of corporate facts</strong> locked in charts and slides—and how <strong>VLM Structured Summaries + Bound <code>image_id</code> + Cropped Page Evidence</strong> deliver 100% visual grounding.</p>
+      <h4>Day 16 · GraphRAG vs Vector RAG: Solving Multi-Hop Relationship Queries</h4>
+      <p>Why flat Top-K vector search grabs <strong>isolated chunks</strong> and breaks 3-hop joins—and how <strong>(Entity → Relation → Entity) Traversal + Hybrid Vector Merge</strong> solves multi-hop queries cleanly with <code>chunk_id</code> provenance.</p>
       <p>
-        <a href="https://www.instagram.com/p/DhQbtR0GaX0/"><strong>▶ Watch Reel</strong></a>
+        <a href="https://rajatbuilds.pages.dev/episodes/day-16/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://rajatbuilds.pages.dev/episodes/day-15/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-15-multimodal-rag"><strong>💻 Python Demo</strong></a>
+        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-16-graph-rag-vs-vector"><strong>💻 Python Demo</strong></a>
         &nbsp;·&nbsp;
         <a href="https://rajatbuilds.pages.dev/roadmap?mod=M2"><strong>🧭 100-Day Roadmap</strong></a>
         &nbsp;·&nbsp;
