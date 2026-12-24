@@ -59,6 +59,8 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
       <h4>Day 16 · GraphRAG vs Vector RAG: Solving Multi-Hop Relationship Queries</h4>
       <p>Why flat Top-K vector search grabs <strong>isolated chunks</strong> and breaks 3-hop joins—and how <strong>(Entity → Relation → Entity) Traversal + Hybrid Vector Merge</strong> solves multi-hop queries cleanly with <code>chunk_id</code> provenance.</p>
       <p>
+        <a href="https://www.instagram.com/reel/DhTAipaDCKh/"><strong>▶ Watch Reel</strong></a>
+        &nbsp;·&nbsp;
         <a href="https://rajatbuilds.pages.dev/episodes/day-16/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-16-graph-rag-vs-vector"><strong>💻 Python Demo</strong></a>
