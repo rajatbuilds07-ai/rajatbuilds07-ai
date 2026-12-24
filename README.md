@@ -31,7 +31,7 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
   <tr>
     <td width="33%" valign="top">
       <h4>⚡ Layer 1–2 · Foundations &amp; RAG</h4>
-      <sub>Tokens, Pydantic contracts, layout-aware PDF/OCR parsing, BM25 + dense RRF, HNSW tuning, multi-tenant pre-filtering, semantic routing, multi-modal RAG &amp; GraphRAG.</sub>
+      <sub>Tokens, Pydantic contracts, layout-aware PDF/OCR parsing, BM25 + dense RRF, HNSW, GraphRAG, latency optimization, Retrieval/Faithfulness evals &amp; LLM engine internals (Prefill/Decode, KV-Cache, Prefix Caching, SSE).</sub>
     </td>
     <td width="33%" valign="top">
       <h4>🧠 Layer 3–4 · Agents &amp; Evals</h4>
@@ -46,26 +46,24 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
 
 ---
 
-### Latest Episode — Day 16
+### Latest Episode — Day 25
 
 <table>
   <tr>
     <td width="210" align="center" valign="top">
-      <a href="https://rajatbuilds.pages.dev/episodes/day-16/">
-        <img src="./assets/day16_fixed.png" alt="Day 16 — Why Vector RAG Fails Multi-Hop" width="185" />
+      <a href="https://rajatbuilds.pages.dev/episodes/day-25/">
+        <img src="./assets/day25_fixed.png" alt="Day 25 — Stop Making Users Wait" width="185" />
       </a>
     </td>
     <td valign="top">
-      <h4>Day 16 · GraphRAG vs Vector RAG: Solving Multi-Hop Relationship Queries</h4>
-      <p>Why flat Top-K vector search grabs <strong>isolated chunks</strong> and breaks 3-hop joins—and how <strong>(Entity → Relation → Entity) Traversal + Hybrid Vector Merge</strong> solves multi-hop queries cleanly with <code>chunk_id</code> provenance.</p>
+      <h4>Day 25 · Streaming SSE &amp; Perceived Latency (TTFT vs Total Generation Time)</h4>
+      <p>Why making users stare at a <strong>6s loading spinner</strong> loses ~40% of sessions even when token #1 is ready in 300ms—and how <strong>Early SSE Deltas + Final Schema Validation</strong> deliver instant UX safely.</p>
       <p>
-        <a href="https://www.instagram.com/reel/DhTAipaDCKh/"><strong>▶ Watch Reel</strong></a>
+        <a href="https://rajatbuilds.pages.dev/episodes/day-25/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://rajatbuilds.pages.dev/episodes/day-16/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
+        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-25-sse-streaming-ttft"><strong>💻 Python Demo</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-16-graph-rag-vs-vector"><strong>💻 Python Demo</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://rajatbuilds.pages.dev/roadmap?mod=M2"><strong>🧭 100-Day Roadmap</strong></a>
+        <a href="https://rajatbuilds.pages.dev/roadmap?mod=M3"><strong>🧭 100-Day Roadmap</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/blob/main/roadmap/The%20Real%20AI%20Engineer%20Roadmap%20(2026%20Production%20Edition).pdf"><strong>📄 2026 Roadmap PDF</strong></a>
       </p>
@@ -93,5 +91,5 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
 ---
 
 <div align="center">
-  <sub>Explore all shipped episodes &amp; free calculators at <a href="https://rajatbuilds.pages.dev"><strong>rajatbuilds.pages.dev</strong></a> • Contact: <a href="mailto:rajatbuilds.ai@gmail.com">rajatbuilds.ai@gmail.com</a></sub>
+  <sub>Explore all shipped episodes &amp; free calculators at <a href="https://rajatbuilds.pages.dev"><strong>rajatbuilds.pages.dev</strong></a> • Contact: <a href="mailto:rajatbuilds07@gmail.com">rajatbuilds07@gmail.com</a></sub>
 </div>
