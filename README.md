@@ -46,24 +46,26 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
 
 ---
 
-### Latest Episode — Day 25
+### Latest Episode — Day 17
 
 <table>
   <tr>
     <td width="210" align="center" valign="top">
-      <a href="https://rajatbuilds.pages.dev/episodes/day-25/">
-        <img src="./assets/day25_fixed.png" alt="Day 25 — Stop Making Users Wait" width="185" />
+      <a href="https://rajatbuilds.pages.dev/episodes/day-17/">
+        <img src="./assets/day17_fixed.png" alt="Day 17 — Why Your RAG Feels So Slow" width="185" />
       </a>
     </td>
     <td valign="top">
-      <h4>Day 25 · Streaming SSE &amp; Perceived Latency (TTFT vs Total Generation Time)</h4>
-      <p>Why making users stare at a <strong>6s loading spinner</strong> loses ~40% of sessions even when token #1 is ready in 300ms—and how <strong>Early SSE Deltas + Final Schema Validation</strong> deliver instant UX safely.</p>
+      <h4>Day 17 · RAG Latency Optimization: Async Retrieval, Caching &amp; Streaming</h4>
+      <p>Why sequential embed, search, rerank, and blocking LLM waits stall users for <strong>4.5 seconds</strong>—and how <strong>Parallel <code>asyncio.gather</code> + Query Embedding Cache + Capped Top-15 Rerank + SSE Streaming</strong> cut TTFT under 700ms.</p>
       <p>
-        <a href="https://rajatbuilds.pages.dev/episodes/day-25/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
+        <a href="https://www.instagram.com/reel/DhVlSYGj1OV/"><strong>▶ Watch Reel</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-25-sse-streaming-ttft"><strong>💻 Python Demo</strong></a>
+        <a href="https://rajatbuilds.pages.dev/episodes/day-17/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://rajatbuilds.pages.dev/roadmap?mod=M3"><strong>🧭 100-Day Roadmap</strong></a>
+        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-17-rag-latency-optimization"><strong>💻 Python Demo</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://rajatbuilds.pages.dev/roadmap?mod=M2"><strong>🧭 100-Day Roadmap</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/blob/main/roadmap/The%20Real%20AI%20Engineer%20Roadmap%20(2026%20Production%20Edition).pdf"><strong>📄 2026 Roadmap PDF</strong></a>
       </p>
