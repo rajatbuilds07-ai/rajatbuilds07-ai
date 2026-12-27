@@ -46,24 +46,24 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
 
 ---
 
-### Latest Episode — Day 17
+### Latest Episode — Day 19
 
 <table>
   <tr>
     <td width="210" align="center" valign="top">
-      <a href="https://rajatbuilds.pages.dev/episodes/day-17/">
-        <img src="./assets/day17_fixed.png" alt="Day 17 — Why Your RAG Feels So Slow" width="185" />
+      <a href="https://rajatbuilds.pages.dev/episodes/day-19/">
+        <img src="./assets/day19_fixed.png" alt="Day 19 — Right Docs Wrong Answer" width="185" />
       </a>
     </td>
     <td valign="top">
-      <h4>Day 17 · RAG Latency Optimization: Async Retrieval, Caching &amp; Streaming</h4>
-      <p>Why sequential embed, search, rerank, and blocking LLM waits stall users for <strong>4.5 seconds</strong>—and how <strong>Parallel <code>asyncio.gather</code> + Query Embedding Cache + Capped Top-15 Rerank + SSE Streaming</strong> cut TTFT under 700ms.</p>
+      <h4>Day 19 · Evaluating Faithfulness &amp; Context Precision (Automated RAG Evals)</h4>
+      <p>Why retrieving the right chunks still lets LLMs smuggle outdated training memory into answers—and how <strong>Atomic Claim Extraction + Context Entailment + Precision Evals</strong> catch silent hallucinations before production.</p>
       <p>
-        <a href="https://www.instagram.com/reel/DhVlSYGj1OV/"><strong>▶ Watch Reel</strong></a>
+        <a href="https://www.instagram.com/reel/Dhau1o_CcNI/"><strong>▶ Watch Reel</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://rajatbuilds.pages.dev/episodes/day-17/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
+        <a href="https://rajatbuilds.pages.dev/episodes/day-19/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-17-rag-latency-optimization"><strong>💻 Python Demo</strong></a>
+        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-19-rag-faithfulness-evals"><strong>💻 Python Demo</strong></a>
         &nbsp;·&nbsp;
         <a href="https://rajatbuilds.pages.dev/roadmap?mod=M2"><strong>🧭 100-Day Roadmap</strong></a>
         &nbsp;·&nbsp;
