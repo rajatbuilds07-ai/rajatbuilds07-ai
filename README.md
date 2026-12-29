@@ -46,26 +46,26 @@ Every episode ships with **runnable Python simulations**, **visual architecture 
 
 ---
 
-### Latest Episode — Day 19
+### Latest Episode — Day 21
 
 <table>
   <tr>
     <td width="210" align="center" valign="top">
-      <a href="https://rajatbuilds.pages.dev/episodes/day-19/">
-        <img src="./assets/day19_fixed.png" alt="Day 19 — Right Docs Wrong Answer" width="185" />
+      <a href="https://rajatbuilds.pages.dev/episodes/day-21/">
+        <img src="./assets/day21_fixed.png" alt="Day 21 — One LLM Call Two Bottlenecks" width="185" />
       </a>
     </td>
     <td valign="top">
-      <h4>Day 19 · Evaluating Faithfulness &amp; Context Precision (Automated RAG Evals)</h4>
-      <p>Why retrieving the right chunks still lets LLMs smuggle outdated training memory into answers—and how <strong>Atomic Claim Extraction + Context Entailment + Precision Evals</strong> catch silent hallucinations before production.</p>
+      <h4>Day 21 · How LLMs Generate Text: Prefill vs Decode &amp; Memory Bandwidth</h4>
+      <p>Why a 10,000-token prompt emits its first word in ~400ms while generating 500 output tokens takes 8+ seconds—and how tracking <strong>Compute-Bound Prefill (TTFT) vs Memory-Bandwidth-Bound Decode (Tokens/Sec)</strong> fixes LLM latency bottlenecks.</p>
       <p>
-        <a href="https://www.instagram.com/reel/Dhau1o_CcNI/"><strong>▶ Watch Reel</strong></a>
+        <a href="https://www.instagram.com/reel/Dhf4e0DjcGL/"><strong>▶ Watch Reel</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://rajatbuilds.pages.dev/episodes/day-19/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
+        <a href="https://rajatbuilds.pages.dev/episodes/day-21/"><strong>🗺️ Breakdown &amp; Notes</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-19-rag-faithfulness-evals"><strong>💻 Python Demo</strong></a>
+        <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/tree/main/day-21-prefill-vs-decode"><strong>💻 Python Demo</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://rajatbuilds.pages.dev/roadmap?mod=M2"><strong>🧭 100-Day Roadmap</strong></a>
+        <a href="https://rajatbuilds.pages.dev/roadmap?mod=M3"><strong>🧭 100-Day Roadmap</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/rajatbuilds07-ai/real-ai-engineer-guidebook/blob/main/roadmap/The%20Real%20AI%20Engineer%20Roadmap%20(2026%20Production%20Edition).pdf"><strong>📄 2026 Roadmap PDF</strong></a>
       </p>
